@@ -20,6 +20,8 @@ dependencies = [
     "hyperopt>=0.3.0",
     "google-cloud-storage>=3.18.0",
     "pre-commit>=4.7.0",
+    "pytest>=7.4.4",
+    "pytest-cov>=6.3.0",
 ]
 
 [project.scripts]
